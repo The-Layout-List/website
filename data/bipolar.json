@@ -72,6 +72,13 @@
 			"percent": 100,
 			"mobile": true,
 			"enjoyment": 10
+		},
+		{
+			"user": "hakapui199",
+			"link": "https://youtu.be/gYCPAxXsel4?si=Tl8rNj5JUgOAtO3e",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 8
 		}
 	]
 }
