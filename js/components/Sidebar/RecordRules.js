@@ -12,7 +12,7 @@ export default {
                 Records for Easy+ layouts must have audible clicks for the entire completion attempt. This does not include mods that add artificial click sounds.
             </p>
             <p>
-                Complete raw footage is required alongside your record for any layouts in Extreme Tier or above.
+                Complete raw footage is required alongside your record for any layouts in Legendary Tier or above.
             </p>
             <p>
                 The recording must have a previous attempt and death animation shown before the completion, unless the completion is on the first attempt.
