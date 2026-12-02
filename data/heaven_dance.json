@@ -51,6 +51,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 4
+		},
+		{
+			"user": "HaydenTRX",
+			"link": "https://www.youtube.com/watch?v=zWm1hUrg0v4",
+			"percent": 100,
+			"enjoyment": 0
 		}
 	]
 }
