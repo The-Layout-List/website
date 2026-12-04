@@ -192,6 +192,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 1
+		},
+		{
+			"user": "kameron88",
+			"link": "https://youtu.be/MIcAvfrxV8Q?is=aqx52soyRxdOOqEm",
+			"percent": 100,
+			"mobile": true
 		}
 	]
 }
