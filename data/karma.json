@@ -356,6 +356,13 @@
 			"link": "https://www.youtube.com/watch?v=m7czPD254UE",
 			"percent": 100,
 			"enjoyment": 10
+		},
+		{
+			"user": "deletenine",
+			"link": "https://www.youtube.com/watch?v=gLNWaZBoQHU",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 7
 		}
 	]
 }

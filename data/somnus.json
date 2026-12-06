@@ -1,7 +1,10 @@
 {
 	"id": 151270026,
 	"name": "SOMNUS",
-	"creators": ["edengardenia","Underground82"],
+	"creators": [
+		"edengardenia",
+		"Underground82"
+	],
 	"verifier": "Hydraniac",
 	"verification": "https://youtu.be/YCy9yKNGA7w?si=4J4fY_zJt7Vi69yU",
 	"percentToQualify": 60,
@@ -10,5 +13,13 @@
 	"song": "Somnus - Monuments",
 	"songLink": "https://drive.google.com/file/d/1N_JHTRPpIjRTiMV4jr1IyCcw_5swwcUW/view?usp=sharing",
 	"enjoyment": 8,
-	"records": []
+	"records": [
+		{
+			"user": "deletenine",
+			"link": "https://www.youtube.com/watch?v=gLNWaZBoQHU",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 8
+		}
+	]
 }
