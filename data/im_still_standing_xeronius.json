@@ -58,6 +58,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 6
+		},
+		{
+			"user": "Banana2727",
+			"link": "https://m.youtube.com/watch?v=-ktMuz-v5TM&pp=0gcJCWQCo7VqN5tD",
+			"percent": 100,
+			"enjoyment": 0
 		}
 	]
 }
