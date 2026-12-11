@@ -528,6 +528,12 @@
 			"percent": 100,
 			"enjoyment": 10,
 			"mobile": true
+		},
+		{
+			"user": "shadowvortex01",
+			"link": "https://medal.tv/games/geometry-dash/clips/o2SqjtsMD0uSrNs3D?invite=cr-MSwyUjIsNjcwMzU3OTUx",
+			"percent": 100,
+			"mobile": false
 		}
 	]
 }
