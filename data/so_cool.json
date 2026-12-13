@@ -1755,6 +1755,13 @@
 			"link": "https://youtu.be/PX6rYFeX2ss",
 			"percent": 100,
 			"enjoyment": 9
+		},
+		{
+			"user": "Lkr",
+			"link": "https://youtu.be/ThGoUx70QUY?is=jKHbLuwek_7dcyu7",
+			"percent": 100,
+			"enjoyment": 1,
+			"mobile": true
 		}
 	]
 }
