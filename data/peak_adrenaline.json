@@ -200,6 +200,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 6
+		},
+		{
+			"user": "LifeguardYT",
+			"link": "https://youtu.be/6sSPoBWAa0M",
+			"percent": 100,
+			"enjoyment": 10
 		}
 	]
 }
