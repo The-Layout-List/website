@@ -87,6 +87,12 @@
 			"link": "https://www.youtube.com/watch?v=TiWwL70BjqM",
 			"percent": 100,
 			"mobile": true
+		},
+		{
+			"user": "LostMiha",
+			"link": "https://youtu.be/rpSji_J0Bvw",
+			"percent": 100,
+			"enjoyment": 4
 		}
 	]
 }
