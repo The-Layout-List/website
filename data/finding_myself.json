@@ -63,6 +63,13 @@
 			"link": "https://youtu.be/Edh95JmRctM",
 			"percent": 100,
 			"mobile": false
+		},
+		{
+			"user": "mrcrunchywaffle",
+			"link": "https://www.youtube.com/watch?v=_TeOYF2We3k",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 5
 		}
 	]
 }
