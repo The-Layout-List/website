@@ -2176,5 +2176,14 @@
 		"from_rank": null,
 		"above": "zzz",
 		"below": "time_shell"
+	},
+	{
+		"date": 1797462637,
+		"action": "placed",
+		"name": "loving_you",
+		"to_rank": 487,
+		"from_rank": null,
+		"above": "salukis_is_dead",
+		"below": "blue_cross"
 	}
 ]
