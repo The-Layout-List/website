@@ -2212,5 +2212,14 @@
 		"from_rank": null,
 		"above": "immaculant",
 		"below": "heartbreaker"
+	},
+	{
+		"date": 1797462721,
+		"action": "placed",
+		"name": "zato",
+		"to_rank": 228,
+		"from_rank": null,
+		"above": "kill_pressure",
+		"below": "rupture"
 	}
 ]
