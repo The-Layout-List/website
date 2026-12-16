@@ -2239,5 +2239,14 @@
 		"from_rank": null,
 		"above": "crystallized",
 		"below": "manipulation"
+	},
+	{
+		"date": 1797462763,
+		"action": "placed",
+		"name": "sentience",
+		"to_rank": 47,
+		"from_rank": null,
+		"above": "sugarcoat",
+		"below": "celestia"
 	}
 ]
