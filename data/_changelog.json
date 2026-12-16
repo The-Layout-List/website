@@ -2248,5 +2248,14 @@
 		"from_rank": null,
 		"above": "sugarcoat",
 		"below": "celestia"
+	},
+	{
+		"date": 1797462916,
+		"action": "raised",
+		"name": "the_gods_willing",
+		"to_rank": 136,
+		"from_rank": 144,
+		"above": "vodka_circles",
+		"below": "salukis_never_clear_xvelocityy"
 	}
 ]
