@@ -2185,5 +2185,14 @@
 		"from_rank": null,
 		"above": "salukis_is_dead",
 		"below": "blue_cross"
+	},
+	{
+		"date": 1797462655,
+		"action": "placed",
+		"name": "comobusatrion",
+		"to_rank": 437,
+		"from_rank": null,
+		"above": "i_already_died",
+		"below": "salukis_never_clear"
 	}
 ]
