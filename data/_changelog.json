@@ -2230,5 +2230,14 @@
 		"from_rank": null,
 		"above": "zato",
 		"below": "a_red_level"
+	},
+	{
+		"date": 1797462748,
+		"action": "placed",
+		"name": "forfeit",
+		"to_rank": 140,
+		"from_rank": null,
+		"above": "crystallized",
+		"below": "manipulation"
 	}
 ]
