@@ -2221,5 +2221,14 @@
 		"from_rank": null,
 		"above": "kill_pressure",
 		"below": "rupture"
+	},
+	{
+		"date": 1797462736,
+		"action": "placed",
+		"name": "ppgzz",
+		"to_rank": 227,
+		"from_rank": null,
+		"above": "zato",
+		"below": "a_red_level"
 	}
 ]
