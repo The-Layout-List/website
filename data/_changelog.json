@@ -2257,5 +2257,14 @@
 		"from_rank": 144,
 		"above": "vodka_circles",
 		"below": "salukis_never_clear_xvelocityy"
+	},
+	{
+		"date": 1797462960,
+		"action": "raised",
+		"name": "sugarcoat",
+		"to_rank": 35,
+		"from_rank": 49,
+		"above": "block_disaster",
+		"below": "roshidere"
 	}
 ]
