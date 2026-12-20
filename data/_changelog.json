@@ -2302,5 +2302,14 @@
 		"from_rank": null,
 		"above": "cruelty_of_hope",
 		"below": "tails_doll_007"
+	},
+	{
+		"date": 1797809313,
+		"action": "placed",
+		"name": "howtobeatwasu",
+		"to_rank": 48,
+		"from_rank": null,
+		"above": "up_and_down",
+		"below": "sentience"
 	}
 ]
