@@ -2284,5 +2284,14 @@
 		"from_rank": null,
 		"above": "unnamed_sphere_level",
 		"below": "animosity"
+	},
+	{
+		"date": 1797808852,
+		"action": "placed",
+		"name": "bloodbath_2",
+		"to_rank": 59,
+		"from_rank": null,
+		"above": "quaoar",
+		"below": "titanium"
 	}
 ]
