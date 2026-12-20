@@ -2329,5 +2329,14 @@
 		"from_rank": null,
 		"above": "absolute_zero",
 		"below": "phantom"
+	},
+	{
+		"date": 1797809744,
+		"action": "lowered",
+		"name": "chilly_chappers",
+		"to_rank": 86,
+		"from_rank": 55,
+		"above": "so_based",
+		"below": "doller_menu_too"
 	}
 ]
