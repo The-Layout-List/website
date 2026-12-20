@@ -2311,5 +2311,14 @@
 		"from_rank": null,
 		"above": "up_and_down",
 		"below": "sentience"
+	},
+	{
+		"date": 1797809526,
+		"action": "placed",
+		"name": "dungeon_stage",
+		"to_rank": 43,
+		"from_rank": null,
+		"above": "blade_of_faith",
+		"below": "sky_fortress"
 	}
 ]
