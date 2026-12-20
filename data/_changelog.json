@@ -2266,5 +2266,14 @@
 		"from_rank": 49,
 		"above": "block_disaster",
 		"below": "roshidere"
+	},
+	{
+		"date": 1797808457,
+		"action": "placed",
+		"name": "burbank_house",
+		"to_rank": 176,
+		"from_rank": null,
+		"above": "rose_at_nightfall",
+		"below": "blue_velvet"
 	}
 ]
