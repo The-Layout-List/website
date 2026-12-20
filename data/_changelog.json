@@ -2275,5 +2275,14 @@
 		"from_rank": null,
 		"above": "rose_at_nightfall",
 		"below": "blue_velvet"
+	},
+	{
+		"date": 1797808634,
+		"action": "placed",
+		"name": "blue_mechanic",
+		"to_rank": 88,
+		"from_rank": null,
+		"above": "unnamed_sphere_level",
+		"below": "animosity"
 	}
 ]
