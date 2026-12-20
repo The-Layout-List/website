@@ -2293,5 +2293,14 @@
 		"from_rank": null,
 		"above": "quaoar",
 		"below": "titanium"
+	},
+	{
+		"date": 1797809111,
+		"action": "placed",
+		"name": "blackstar",
+		"to_rank": 51,
+		"from_rank": null,
+		"above": "cruelty_of_hope",
+		"below": "tails_doll_007"
 	}
 ]
