@@ -2320,5 +2320,14 @@
 		"from_rank": null,
 		"above": "blade_of_faith",
 		"below": "sky_fortress"
+	},
+	{
+		"date": 1797809667,
+		"action": "placed",
+		"name": "dust_storm",
+		"to_rank": 23,
+		"from_rank": null,
+		"above": "absolute_zero",
+		"below": "phantom"
 	}
 ]
