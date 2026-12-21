@@ -36,8 +36,23 @@
   },
   {
     "roles": ["helper"],
+    "name": "blueshift",
+    "link": "https://www.youtube.com/@blueshiftgd"
+  },
+  {
+    "roles": ["helper"],
+    "name": "EdenGardenia",
+    "link": "https://www.youtube.com/@EdenGardenia"
+  },
+  {
+    "roles": ["helper"],
     "name": "fusemax",
     "link": "https://www.youtube.com/channel/UCGYb0XyFNd--WOfHbfo3z3Q"
+  },
+  {
+    "roles": ["helper"],
+    "name": "hayden",
+    "link": "https://www.youtube.com/@haydenperhaps"
   },
   {
     "roles": ["helper"],
@@ -45,9 +60,9 @@
     "link": "https://www.youtube.com/@screendoe"
   },
   {
-    "roles": ["helper"],
-    "name": "tangi",
-    "link": "https://www.youtube.com/@Tangiiness"
+    "roles": ["dev"],
+    "name": "DJ JDK",
+    "link": "https://www.youtube.com/@DJJDK"
   },
   {
     "roles": ["dev"],
