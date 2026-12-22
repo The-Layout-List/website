@@ -11,5 +11,12 @@
 	"difficulty": 3,
 	"song": "дурной вкус - пластинки",
 	"songLink": "https://drive.google.com/file/d/1DDLR2CEUy70qnsP7l1azx60yY_UR160q/view?usp=sharing",
-	"records": []
+	"records": [
+		{
+			"user": "mrcrunchywaffle",
+			"link": "https://www.youtube.com/watch?v=PzDMlkjs1NQ",
+			"percent": 100,
+			"enjoyment": 10
+		}
+	]
 }
