@@ -122,6 +122,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 1
+		},
+		{
+			"user": "GOOB",
+			"link": "https://www.youtube.com/watch?v=5tU6Gywsmic",
+			"percent": 100,
+			"enjoyment": 0
 		}
 	]
 }
