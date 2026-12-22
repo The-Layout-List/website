@@ -821,6 +821,13 @@
 			"link": "https://www.youtube.com/watch?v=kqG_7OdjoAc",
 			"percent": 100,
 			"mobile": true
+		},
+		{
+			"user": "Seekrush ",
+			"link": "https://www.youtube.com/watch?v=OzEHJGgXhuE",
+			"percent": 100,
+			"mobile": true,
+			"enjoyment": 10
 		}
 	]
 }
