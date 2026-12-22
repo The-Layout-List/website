@@ -1,5 +1,14 @@
 [
 	{
+		"name": "Sad Pack",
+		"difficulty": 2,
+		"levels": [
+			"wistfulness",
+			"sadness",
+			"despondency"
+		]
+	},
+	{
 		"name": "Quac Pack",
 		"difficulty": 4,
 		"levels": [
