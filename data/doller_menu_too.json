@@ -28,6 +28,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 8
+		},
+		{
+			"user": "cjsoldan",
+			"link": "https://www.youtube.com/watch?v=F5ivRAvCCGQ",
+			"percent": 100,
+			"enjoyment": 8
 		}
 	]
 }
