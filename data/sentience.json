@@ -1,12 +1,21 @@
 {
 	"id": 151097033,
 	"name": "Sentience",
-	"creators": ["poulen"],
+	"creators": [
+		"poulen"
+	],
 	"verifier": "Hydraniac",
 	"verification": "https://medal.tv/games/geometry-dash/clips/nMMVTceuUW3bSDuZb",
 	"percentToQualify": 100,
 	"password": "Free to copy",
 	"difficulty": 7,
 	"song": "Creo - Idolize",
-	"records": []
+	"records": [
+		{
+			"user": "DeleteNine",
+			"link": "https://www.youtube.com/watch?v=gLNWaZBoQHU",
+			"percent": 100,
+			"enjoyment": 9
+		}
+	]
 }
