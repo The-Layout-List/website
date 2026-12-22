@@ -209,6 +209,13 @@
 			"link": "https://www.youtube.com/watch?v=TiWwL70BjqM",
 			"percent": 100,
 			"mobile": true
+		},
+		{
+			"user": "deryamix",
+			"link": "https://www.youtube.com/watch?v=8iSm5oshJ-k",
+			"percent": 100,
+			"mobile": true,
+			"enjoyment": 6
 		}
 	]
 }
