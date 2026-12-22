@@ -1,7 +1,13 @@
 {
 	"id": 146531969,
 	"name": "BLACKSTAR",
-	"creators": ["Ludvigg","mas6n","jackyy","Cageisrad","Fizzlenn"],
+	"creators": [
+		"Ludvigg",
+		"mas6n",
+		"jackyy",
+		"Cageisrad",
+		"Fizzlenn"
+	],
 	"verifier": "ghoulzstar",
 	"verification": "https://youtu.be/dbOBh6PGa8w?si=wXjlYk5fUPd26P65",
 	"percentToQualify": 54,
@@ -10,5 +16,12 @@
 	"song": "willyrodriguezwastaken & drugbug - stop calling",
 	"enjoyment": 8,
 	"showcase": "https://youtu.be/0J5qH_IOehQ?si=Rke7oxjCE6aVOAon",
-	"records": []
+	"records": [
+		{
+			"user": "Hydraniac",
+			"link": "https://medal.tv/games/geometry-dash/clips/o5NmlG5WC_8JIYaiM?invite=cr-MSxud0IsMTg1OTcxMTAw",
+			"percent": 100,
+			"enjoyment": 10
+		}
+	]
 }
