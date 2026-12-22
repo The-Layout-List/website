@@ -1469,6 +1469,13 @@
 			"link": "https://youtu.be/Sq0B_pn8VwQ",
 			"percent": 100,
 			"enjoyment": 9
+		},
+		{
+			"user": "gmdreno",
+			"link": "https://youtu.be/T7sxvt8QAUA?si=K4Z2pkYa4WdvgYix",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 10
 		}
 	]
 }
