@@ -120,6 +120,12 @@
 			"percent": 100,
 			"mobile": false,
 			"enjoyment": 6
+		},
+		{
+			"user": "palkis",
+			"link": "https://youtu.be/pEhUovtT1cc",
+			"percent": 100,
+			"enjoyment": 6
 		}
 	]
 }
