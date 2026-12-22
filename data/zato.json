@@ -1,7 +1,9 @@
 {
 	"id": 152254953,
 	"name": "Z.A.T.O.",
-	"creators": ["jet"],
+	"creators": [
+		"jet"
+	],
 	"verifier": "jet",
 	"verification": "https://www.youtube.com/watch?v=z9xq0Va4Wcc",
 	"percentToQualify": 100,
@@ -9,5 +11,13 @@
 	"difficulty": 3,
 	"song": "SCENE - Out of Love (Instrumental Version)",
 	"songLink": "https://drive.google.com/file/d/1yJ7lSZkSoDm8BhS-pFJlmn2qsBZT8VXm/view?usp=sharing",
-	"records": []
+	"records": [
+		{
+			"user": "poke zach",
+			"link": "https://youtu.be/MjL4r_RyixA?si=cadSJlGC-SZPaxCn",
+			"percent": 100,
+			"mobile": true,
+			"enjoyment": 2
+		}
+	]
 }
