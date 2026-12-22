@@ -11,5 +11,12 @@
 	"password": "Free to copy",
 	"difficulty": 3,
 	"song": "Teminite & Evilwave - Rattlesnake",
-	"records": []
+	"records": [
+		{
+			"user": "DeleteNine",
+			"link": "https://www.youtube.com/watch?v=gLNWaZBoQHU",
+			"percent": 100,
+			"enjoyment": 8
+		}
+	]
 }
