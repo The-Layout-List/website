@@ -141,6 +141,13 @@
 			"percent": 100,
 			"mobile": true,
 			"enjoyment": 6
+		},
+		{
+			"user": "sphericle",
+			"link": "https://youtu.be/7FwWostKDSU?si=65B-UPdmwDULmFvj",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 10
 		}
 	]
 }
