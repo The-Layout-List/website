@@ -158,6 +158,13 @@
 			"link": "https://youtu.be/ovYebHt1Bd0?is=L0Vx1PZpJu0s6Vck",
 			"percent": 100,
 			"mobile": true
+		},
+		{
+			"user": "sphericle",
+			"link": "https://youtu.be/NR9JZNGZarg?si=ETkCMPb3yxPR4xyd",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 10
 		}
 	]
 }

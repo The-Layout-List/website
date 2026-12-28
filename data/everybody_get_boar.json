@@ -254,6 +254,13 @@
 			"link": "https://youtu.be/5h6Ywpoqbc4",
 			"percent": 100,
 			"mobile": true
+		},
+		{
+			"user": "sphericle",
+			"link": "https://youtu.be/NR9JZNGZarg?si=ETkCMPb3yxPR4xyd",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 10
 		}
 	]
 }
