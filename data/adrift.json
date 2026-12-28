@@ -382,6 +382,13 @@
 			"link": "https://www.youtube.com/watch?v=BS6V8LiEPZA",
 			"percent": 100,
 			"enjoyment": 10
+		},
+		{
+			"user": "lingonax",
+			"link": "https://youtu.be/BG4wxkz6P50",
+			"percent": 100,
+			"mobile": false,
+			"enjoyment": 8
 		}
 	]
 }
